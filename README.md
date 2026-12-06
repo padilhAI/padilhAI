@@ -21,7 +21,7 @@
 
 - 🎬 8 years of video editing and motion design. Now I write the code that does the edit:
   - **Pad Cut AI**: desktop app for macOS and Windows, 500+ automated tests, 646K views on the clips it cut for one channel.
-  - **Editor Amarelo**: a Claude Code agent that takes a 32-minute recording to finished reels with nobody at the keyboard.
+  - [**Editor Amarelo**](https://github.com/padilhAI/editor-amarelo): a Claude Code agent that takes a 32-minute recording to finished reels with nobody at the keyboard.
 - 🤖 I build with coding agents every day, so a good part of my code keeps them honest: evals, checks and small pull requests.
 - 🌎 Open to remote roles with international teams in AI automation and video tooling.
 
@@ -30,6 +30,7 @@
 - [**padcut-core**](https://github.com/padilhAI/padcut-core): edit planning from a word-level transcript. Drops retakes, tightens pauses, adds an emphasis zoom and renders in one FFmpeg pass. Python, no dependencies, 40 tests.
 - [**busca-transcricoes**](https://github.com/padilhAI/busca-transcricoes): semantic search over hours of transcribed video, local and free. Multilingual embeddings and BM25 in SQLite; 90% of answers in the top 5 on 21.8 h of speech.
 - [**agent-eval**](https://github.com/padilhAI/agent-eval): evals as unit tests for coding agents. Blind A/B runs of an agent's instructions with Claude Code; the candidate ships only if nothing gets worse.
+- [**editor-amarelo**](https://github.com/padilhAI/editor-amarelo): raw talking-head video to 9:16 reels with animated captions. The agent picks the cuts; the tool reframes on the face, renders in headless Chrome and checks every frame before delivery.
 - [**commit-pr-check**](https://github.com/padilhAI/commit-pr-check): hook and GitHub Action that refuse commits without a reason and PRs without a verification.
 - [**pad-cut-ai-releases**](https://github.com/padilhAI/pad-cut-ai-releases): public test builds of Pad Cut AI. [Case study](https://padilhai.github.io/ppvfx-motion/en/pad-cut-ai/).
 - [**ppvfx-motion**](https://github.com/padilhAI/ppvfx-motion): my website. Astro, TypeScript, Playwright and axe-core.
