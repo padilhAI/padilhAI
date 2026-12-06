@@ -31,6 +31,7 @@
 - [**busca-transcricoes**](https://github.com/padilhAI/busca-transcricoes): semantic search over hours of transcribed video, local and free. Multilingual embeddings and BM25 in SQLite; 90% of answers in the top 5 on 21.8 h of speech.
 - [**agent-eval**](https://github.com/padilhAI/agent-eval): evals as unit tests for coding agents. Blind A/B runs of an agent's instructions with Claude Code; the candidate ships only if nothing gets worse.
 - [**editor-amarelo**](https://github.com/padilhAI/editor-amarelo): raw talking-head video to 9:16 reels with animated captions. The agent picks the cuts; the tool reframes on the face, renders in headless Chrome and checks every frame before delivery.
+- [**skills**](https://github.com/padilhAI/skills): my Claude Code skills for cutting talking-head video, reframing to 9:16, Premiere/DaVinci timelines, driving CapCut and writing captions. MIT.
 - [**commit-pr-check**](https://github.com/padilhAI/commit-pr-check): hook and GitHub Action that refuse commits without a reason and PRs without a verification.
 - [**pad-cut-ai-releases**](https://github.com/padilhAI/pad-cut-ai-releases): public test builds of Pad Cut AI. [Case study](https://padilhai.github.io/ppvfx-motion/en/pad-cut-ai/).
 - [**ppvfx-motion**](https://github.com/padilhAI/ppvfx-motion): my website. Astro, TypeScript, Playwright and axe-core.
