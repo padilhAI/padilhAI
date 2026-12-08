@@ -27,6 +27,7 @@
 
 ### 🛠️ Projects
 
+- [**pinterest-motion-style**](https://github.com/padilhAI/pinterest-motion-style): 60fps editorial motion-design skill and local toolkit. Measures camera motion via OpenCV optical flow, runs local rotoscoping, sources archival or AI studio cutouts and audits renders in Remotion/AE.
 - [**padcut-core**](https://github.com/padilhAI/padcut-core): edit planning from a word-level transcript. Drops retakes, tightens pauses, adds an emphasis zoom and renders in one FFmpeg pass. Python, no dependencies, 40 tests.
 - [**busca-transcricoes**](https://github.com/padilhAI/busca-transcricoes): semantic search over hours of transcribed video, local and free. Multilingual embeddings and BM25 in SQLite; 90% of answers in the top 5 on 21.8 h of speech.
 - [**agent-eval**](https://github.com/padilhAI/agent-eval): evals as unit tests for coding agents. Blind A/B runs of an agent's instructions with Claude Code; the candidate ships only if nothing gets worse.
