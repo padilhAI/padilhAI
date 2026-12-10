@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/header.png" alt="Paulo Padilha, AI Automation Developer. Video tools in Python, FFmpeg and LLM APIs. 646K views on clips cut by Pad Cut AI." width="100%"></p>
+<p align="center"><img src="assets/header.png" alt="Paulo Padilha, AI Automation Developer. Video tools in Python, FFmpeg and LLM APIs. 849K views on clips cut by Pad Cut AI." width="100%"></p>
 
 <p align="center">
   <em>AI Automation Developer · 🎬 Video Tools · 🌎 Remote from Brazil</em>
@@ -20,7 +20,7 @@
 ### 🧠 About me
 
 - 🎬 8 years of video editing and motion design. Now I write the code that does the edit:
-  - **Pad Cut AI**: desktop app for macOS and Windows, 500+ automated tests, 646K views on the clips it cut for one channel.
+  - **Pad Cut AI**: desktop app for macOS and Windows, 500+ automated tests, 849K views on the clips it cut for one channel.
   - [**Editor Amarelo**](https://github.com/padilhAI/editor-amarelo): a Claude Code agent that takes a 32-minute recording to finished reels with nobody at the keyboard.
 - 🤖 I build with coding agents every day, so a good part of my code keeps them honest: evals, checks and small pull requests.
 - 🌎 Open to remote roles with international teams in AI automation and video tooling.
