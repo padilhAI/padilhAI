@@ -1,7 +1,7 @@
-<p align="center"><img src="assets/header.png" alt="Paulo Padilha, AI Automation Developer. Video tools in Python, FFmpeg and LLM APIs. 849K views on clips cut by Pad Cut AI." width="100%"></p>
+<p align="center"><img src="assets/header.png" alt="Paulo Padilha, Video Editor and Motion Designer. I build the tools I edit with, using AI coding agents. 849K views on clips cut by Pad Cut AI." width="100%"></p>
 
 <p align="center">
-  <em>AI Automation Developer · 🎬 Video Tools · 🌎 Remote from Brazil</em>
+  <em>Video Editor & Motion Designer · 🛠️ I build the tools I edit with · 🌎 Remote from Brazil</em>
 </p>
 
 <p align="center">
@@ -12,18 +12,18 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/paulopadilhai/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAyLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8%2BPC9zdmc%2B&logoColor=white"/></a>
   <a href="mailto:contato.pdlh@gmail.com"><img src="https://img.shields.io/badge/contato.pdlh@gmail.com-1B2632?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://padilhai.github.io/ppvfx-motion/en/dev/"><img src="https://img.shields.io/badge/Website-8A6A3F?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+  <a href="https://padilhai.github.io/ppvfx-motion/en/"><img src="https://img.shields.io/badge/Website-8A6A3F?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </p>
 
 ---
 
 ### 🧠 About me
 
-- 🎬 8 years of video editing and motion design. Now I write the code that does the edit:
+- 🎬 8 years of video editing and motion design. Now I also build the tools that do the edit, with AI coding agents:
   - **Pad Cut AI**: desktop app for macOS and Windows, 500+ automated tests, 849K views on the clips it cut for one channel.
   - [**Editor Amarelo**](https://github.com/padilhAI/editor-amarelo): a Claude Code agent that takes a 32-minute recording to finished reels with nobody at the keyboard.
 - 🤖 I build with coding agents every day, so a good part of my code keeps them honest: evals, checks and small pull requests.
-- 🌎 Open to remote roles with international teams in AI automation and video tooling.
+- 🌎 Open to remote roles with international teams in video editing, motion design and creative tools.
 
 ### 🛠️ Projects
 
